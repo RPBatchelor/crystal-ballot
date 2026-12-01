@@ -3,7 +3,7 @@
  "jurisdiction": "FED",
  "election_date": "2028-05-20",
  "election_date_known": false,
- "generated_at": "2026-11-30T01:05:26+00:00",
+ "generated_at": "2026-12-01T08:50:31+00:00",
  "cycles": [
   {
    "election_id": "fed-2010",
@@ -35,6 +35,22 @@
   }
  ],
  "polls": [
+  {
+   "pollster": "Roy Morgan",
+   "client": "rowspan=\"2\"",
+   "field_start": "2026-11-16",
+   "field_end": "2026-11-29",
+   "sample_size": "2636",
+   "ALP": 23.5,
+   "COAL": 26.5,
+   "GRN": 15.5,
+   "ONP": "21.5",
+   "IND": null,
+   "OTH": 13.0,
+   "tpp_alp_vs_coal": 47.5,
+   "tpp_alp_vs_onp": null,
+   "cycle": "fed-next"
+  },
   {
    "pollster": "Essential",
    "client": "The Guardian",
@@ -37908,10 +37924,6 @@
    "description": "Barnaby Joyce joins One Nation"
   },
   {
-   "event_date": "2025-12-14",
-   "description": "Bondi Beach shooting"
-  },
-  {
    "event_date": "2026-01-22",
    "description": "The Liberal\u2013National Coalition is dissolved"
   },
@@ -37946,6 +37958,10 @@
   {
    "event_date": "2026-09-30",
    "description": "Larissa Waters resigns as leader of the Greens; David Shoebridge is elected leader"
+  },
+  {
+   "event_date": "2026-11-28",
+   "description": "Victorian state election (L/NP gain)"
   }
  ]
 }
