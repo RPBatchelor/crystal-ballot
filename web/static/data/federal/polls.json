@@ -3,7 +3,7 @@
  "jurisdiction": "FED",
  "election_date": "2028-05-20",
  "election_date_known": false,
- "generated_at": "2026-12-07T00:57:11+00:00",
+ "generated_at": "2026-12-08T06:21:39+00:00",
  "cycles": [
   {
    "election_id": "fed-2010",
@@ -35,6 +35,22 @@
   }
  ],
  "polls": [
+  {
+   "pollster": "Resolve",
+   "client": "Sydney Morning Herald/The Agelimited access",
+   "field_start": "2026-12-01",
+   "field_end": "2026-12-05",
+   "sample_size": "2250",
+   "ALP": 25.0,
+   "COAL": 26.0,
+   "GRN": 12.0,
+   "ONP": "26.0",
+   "IND": null,
+   "OTH": 11.0,
+   "tpp_alp_vs_coal": null,
+   "tpp_alp_vs_onp": null,
+   "cycle": "fed-next"
+  },
   {
    "pollster": "RedBridge/Accent",
    "client": "Australian Financial Review",
