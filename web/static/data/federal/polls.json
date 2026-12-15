@@ -3,7 +3,7 @@
  "jurisdiction": "FED",
  "election_date": "2028-05-20",
  "election_date_known": false,
- "generated_at": "2026-12-14T08:29:45+00:00",
+ "generated_at": "2026-12-15T14:33:50+00:00",
  "cycles": [
   {
    "election_id": "fed-2010",
@@ -35,6 +35,22 @@
   }
  ],
  "polls": [
+  {
+   "pollster": "YouGov",
+   "client": "News24",
+   "field_start": "2026-12-08",
+   "field_end": "2026-12-15",
+   "sample_size": "1500",
+   "ALP": 23.0,
+   "COAL": 24.0,
+   "GRN": 16.0,
+   "ONP": "27.0",
+   "IND": null,
+   "OTH": null,
+   "tpp_alp_vs_coal": 49.0,
+   "tpp_alp_vs_onp": "53.0",
+   "cycle": "fed-next"
+  },
   {
    "pollster": "Roy Morgan",
    "client": "rowspan=\"2\"",
