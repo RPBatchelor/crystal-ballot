@@ -3,7 +3,7 @@
  "jurisdiction": "FED",
  "election_date": "2028-05-20",
  "election_date_known": false,
- "generated_at": "2026-12-17T22:39:44+00:00",
+ "generated_at": "2026-12-18T22:38:04+00:00",
  "cycles": [
   {
    "election_id": "fed-2010",
@@ -129,6 +129,22 @@
    "OTH": null,
    "tpp_alp_vs_coal": 44.0,
    "tpp_alp_vs_onp": "52.0",
+   "cycle": "fed-next"
+  },
+  {
+   "pollster": "DemosAU",
+   "client": "DemosAU",
+   "field_start": "2026-10-13",
+   "field_end": "2026-12-02",
+   "sample_size": "7874",
+   "ALP": 25.0,
+   "COAL": 24.0,
+   "GRN": 13.0,
+   "ONP": "26.0",
+   "IND": null,
+   "OTH": null,
+   "tpp_alp_vs_coal": null,
+   "tpp_alp_vs_onp": null,
    "cycle": "fed-next"
   },
   {
